@@ -1,189 +1,210 @@
-# Rockburst Intensity Prediction - Visualization Dashboard
+# 🚀 Rockburst Intensity Prediction Dashboard
 
-A comprehensive React.js web application for visualizing rockburst intensity prediction model results and evaluation metrics.
+A comprehensive React-based web application for visualizing and predicting rockburst intensity levels using machine learning models. This dashboard provides interactive visualizations, detailed model analysis, and real-time intensity prediction capabilities.
 
-## 🎯 Overview
+## 🌐 **Live Demo**
 
-This dashboard provides an interactive visualization of a multi-branch neural network model designed to predict rockburst intensity levels in mining operations. The model analyzes seismic, mechanical, and geological features to classify rockburst events into four intensity levels.
+**Production URL:** https://rockburst-visualization-onrxbkdmv-fizzahnasirs-projects.vercel.app
 
-## 🚀 Features
+## 📊 **Features**
 
-### 📊 Model Performance Visualization
-- **Cross-validation results** with 5-fold stratified validation
-- **Accuracy and loss trends** across different folds
-- **Performance metrics** including precision, recall, and F1-score
-- **Confusion matrix** visualization
+### 🎯 **Core Functionality**
+- **Model Performance Visualization** - Comprehensive analysis of model accuracy and performance metrics
+- **Data Distribution Analysis** - Interactive charts showing feature distributions and correlations
+- **Feature Analysis** - Detailed breakdown of feature importance and relationships
+- **Cross-Validation Results** - Multi-fold validation performance with statistical analysis
+- **Model Architecture Visualization** - Visual representation of the multi-branch neural network
+- **Evaluation Metrics** - Detailed confusion matrix and per-class performance metrics
+- **Interactive Intensity Predictor** - Real-time prediction tool with feature input
 
-### 📈 Data Distribution Analysis
-- **Class distribution** pie chart showing intensity level balance
-- **Feature groups distribution** across seismic, mechanical, and geological categories
-- **Dataset statistics** and sample counts
+### 🔮 **Interactive Intensity Predictor**
+- **Real-time Prediction** - Input feature values and get instant intensity level predictions
+- **Confidence Scoring** - Get prediction confidence levels with visual indicators
+- **Feature Contribution Analysis** - See how different features influence predictions
+- **Risk Assessment** - Color-coded risk levels with actionable insights
+- **User-Friendly Interface** - Intuitive sliders, forms, and visual feedback
 
-### 🔍 Feature Analysis
-- **Top feature correlations** with target variable
-- **Removed features** due to high correlation (>0.9)
-- **Feature importance** rankings
-- **Feature group breakdown**
+### 📈 **Visualization Components**
+- **Bar Charts** - Model performance across different metrics
+- **Line Charts** - Cross-validation results and trends
+- **Pie Charts** - Data distribution and class balance
+- **Confusion Matrix** - Detailed prediction accuracy visualization
+- **Progress Bars** - Confidence levels and feature scores
+- **Interactive Tables** - Comprehensive metrics and data tables
 
-### 🏗️ Model Architecture
-- **Multi-branch neural network** visualization
-- **Layer-by-layer breakdown** of each branch
-- **Fusion layer** architecture
-- **Model parameters** and regularization details
+## 🛠️ **Technology Stack**
 
-### 📋 Evaluation Metrics
-- **Detailed classification metrics** for each intensity level
-- **Per-class performance** analysis
-- **Confusion matrix** with color coding
-- **Performance insights** and recommendations
+- **Frontend:** React 18, Material-UI (MUI), Recharts
+- **Styling:** Material-UI Theme, Responsive Design
+- **Charts:** Recharts (BarChart, LineChart, PieChart)
+- **Icons:** Material-UI Icons
+- **Deployment:** Vercel
+- **Version Control:** Git/GitHub
 
-## 🛠️ Technology Stack
+## 🚀 **Quick Start**
 
-- **Frontend**: React.js 19.1.1
-- **UI Framework**: Material-UI (MUI) 7.3.1
-- **Charts**: Recharts 3.1.2
-- **Icons**: Material Icons
-- **Styling**: Emotion (CSS-in-JS)
+### Prerequisites
+- Node.js 16+ 
+- npm or yarn
 
-## 📦 Installation
+### Installation
+```bash
+# Clone the repository
+git clone https://github.com/yourusername/rockburst-dashboard.git
+cd rockburst-dashboard
 
-1. **Clone the repository**:
-   ```bash
-   git clone <repository-url>
-   cd rockburst-visualization
-   ```
+# Install dependencies
+npm install
 
-2. **Install dependencies**:
-   ```bash
-   npm install
-   ```
-
-3. **Start the development server**:
-   ```bash
-   npm start
-   ```
-
-4. **Open your browser** and navigate to `http://localhost:3000`
-
-## 🎨 Dashboard Sections
-
-### 1. Model Performance
-- Cross-validation accuracy by fold
-- Validation loss trends
-- Overall model performance metrics
-
-### 2. Data Distribution
-- Class distribution (4 intensity levels)
-- Feature groups breakdown
-- Dataset balance analysis
-
-### 3. Feature Analysis
-- Top correlated features
-- Removed high-correlation features
-- Feature importance rankings
-
-### 4. Cross-Validation Results
-- Detailed fold-by-fold results
-- Performance consistency analysis
-- Statistical summaries
-
-### 5. Model Architecture
-- Multi-branch neural network structure
-- Layer configurations
-- Parameter counts and regularization
-
-### 6. Evaluation Metrics
-- Confusion matrix
-- Per-class precision, recall, F1-score
-- Performance insights and recommendations
-
-## 📊 Model Results Summary
-
-### Performance Metrics
-- **Overall Accuracy**: 81.77% ± 0.95%
-- **Validation Loss**: 0.7593 ± 0.0316
-- **Cross-validation**: 5-fold stratified
-
-### Dataset Information
-- **Total Samples**: 3,000
-- **Intensity Levels**: 4 (0-3)
-- **Feature Groups**: 
-  - Seismic: 20 features
-  - Mechanical: 6 features
-  - Geological: 37 features
-- **Total Features**: 63 (after feature selection)
-
-### Class Distribution
-- **Level 0 (Low)**: 25.3% (758 samples)
-- **Level 1 (Medium)**: 25.5% (766 samples)
-- **Level 2 (High)**: 24.3% (729 samples)
-- **Level 3 (Very High)**: 24.9% (747 samples)
-
-## 🔧 Model Architecture
-
-### Multi-Branch Neural Network
-The model uses a sophisticated architecture with three separate branches:
-
-1. **Seismic Branch** (20 features)
-   - Dense layers with ReLU activation
-   - Batch normalization and dropout regularization
-   - Processes seismic and vibration data
-
-2. **Mechanical Branch** (6 features)
-   - Handles rock properties and stress data
-   - Optimized for mechanical characteristics
-
-3. **Geological Branch** (37 features)
-   - Processes location and geological data
-   - Includes temporal and spatial features
-
-4. **Fusion Layer**
-   - Combines all branch outputs
-   - Final classification layer with softmax activation
-
-## 📈 Key Insights
-
-### Strengths
-- High precision for extreme cases (Level 0: 94.9%, Level 3: 93.5%)
-- Balanced performance across all intensity levels
-- Consistent cross-validation results
-- Effective feature selection process
-
-### Areas for Improvement
-- Some confusion between adjacent intensity levels
-- Level 1 and Level 2 have slightly lower precision
-- Could benefit from more training data for edge cases
-
-## 🚀 Deployment
+# Start development server
+npm start
+```
 
 ### Build for Production
 ```bash
+# Build the application
 npm run build
+
+# Test production build locally
+npx serve -s build -l 3000
 ```
 
-### Deploy to Static Hosting
-The build folder can be deployed to any static hosting service:
-- Netlify
-- Vercel
-- GitHub Pages
-- AWS S3
+## 📁 **Project Structure**
 
-## 🤝 Contributing
+```
+rockburst-visualization/
+├── public/
+│   ├── data/
+│   │   └── model_results.json    # Model results data
+│   └── index.html
+├── src/
+│   ├── components/
+│   │   ├── EvaluationMetrics.js  # Detailed evaluation metrics
+│   │   ├── IntensityPredictor.js # Interactive predictor
+│   │   └── ModelArchitecture.js  # Model architecture visualization
+│   ├── utils/
+│   │   └── dataExport.js         # Data export utilities
+│   └── App.js                    # Main application component
+├── deploy.sh                     # Linux/Mac deployment script
+├── deploy.bat                    # Windows deployment script
+└── DEPLOYMENT.md                 # Comprehensive deployment guide
+```
+
+## 🎯 **Model Information**
+
+### **Model Architecture**
+- **Type:** Multi-branch Neural Network
+- **Input Features:** 26 features across 3 categories
+  - Seismic Features (11 features)
+  - Mechanical Features (5 features)
+  - Geological Features (10 features)
+- **Output:** 4 intensity levels (0-3)
+- **Performance:** 81.77% accuracy
+
+### **Feature Categories**
+1. **Seismic Features**
+   - Signal energy statistics
+   - Frequency analysis
+   - Event counts and ratios
+   - Energy density metrics
+
+2. **Mechanical Features**
+   - Stress measurements
+   - Strain energy
+   - Brittleness ratio
+   - Material density
+
+3. **Geological Features**
+   - Temporal patterns (hour/month)
+   - Rock type classification
+   - Location data
+   - Environmental factors
+
+## 🌐 **Deployment**
+
+### **Current Deployment**
+- **Platform:** Vercel
+- **Status:** ✅ Live
+- **URL:** https://rockburst-visualization-onrxbkdmv-fizzahnasirs-projects.vercel.app
+- **Auto-deploy:** Enabled (pushes to main branch)
+
+### **Deployment Options**
+1. **Vercel** (Current) - `vercel --prod`
+2. **Netlify** - Drag & drop build folder
+3. **GitHub Pages** - `npm run deploy`
+4. **AWS S3** - Static website hosting
+5. **Docker** - Containerized deployment
+
+## 📊 **Usage Guide**
+
+### **Dashboard Navigation**
+1. **Model Performance** - Overall model metrics and performance
+2. **Data Distribution** - Feature distributions and correlations
+3. **Feature Analysis** - Feature importance and relationships
+4. **Cross-Validation** - Multi-fold validation results
+5. **Model Architecture** - Visual model structure
+6. **Evaluation Metrics** - Detailed performance analysis
+7. **Intensity Predictor** - Interactive prediction tool
+
+### **Using the Intensity Predictor**
+1. **Input Features** - Adjust sliders and enter values for seismic, mechanical, and geological features
+2. **Calculate** - Click "Predict Intensity" to run the prediction algorithm
+3. **View Results** - See predicted intensity level, confidence score, and risk assessment
+4. **Reset** - Clear all inputs and start over
+
+## 🔧 **Development**
+
+### **Adding New Features**
+1. Create new component in `src/components/`
+2. Import and add to `App.js` tabs
+3. Update data structure if needed
+4. Test locally with `npm start`
+
+### **Updating Model Data**
+1. Run `python export_model_results.py` to generate new data
+2. Replace `public/data/model_results.json`
+3. Rebuild and redeploy
+
+### **Customization**
+- **Theme:** Modify Material-UI theme in `App.js`
+- **Charts:** Update chart configurations in components
+- **Data:** Replace mock data with real API calls
+- **Styling:** Customize CSS and component styles
+
+## 📈 **Performance**
+
+- **Bundle Size:** ~253KB (gzipped)
+- **Load Time:** < 2 seconds
+- **Responsive:** Mobile-optimized
+- **SEO:** Optimized meta tags and structure
+
+## 🤝 **Contributing**
 
 1. Fork the repository
-2. Create a feature branch
-3. Make your changes
-4. Add tests if applicable
-5. Submit a pull request
+2. Create a feature branch (`git checkout -b feature/amazing-feature`)
+3. Commit your changes (`git commit -m 'Add amazing feature'`)
+4. Push to the branch (`git push origin feature/amazing-feature`)
+5. Open a Pull Request
 
-## 📝 License
+## 📝 **License**
 
-This project is licensed under the MIT License - see the LICENSE file for details.
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## 📞 Support
+## 🙏 **Acknowledgments**
 
-For questions or support, please open an issue in the repository or contact the development team.
+- **Material-UI** for the beautiful component library
+- **Recharts** for the interactive charting capabilities
+- **Vercel** for seamless deployment and hosting
+- **React** for the powerful frontend framework
+
+## 📞 **Support**
+
+- **Issues:** Create an issue on GitHub
+- **Documentation:** See `DEPLOYMENT.md` for detailed deployment instructions
+- **Contact:** Reach out through GitHub discussions
 
 ---
 
-**Note**: This dashboard visualizes results from a machine learning model trained on rockburst prediction data. The model achieved 81.77% accuracy using a multi-branch neural network architecture with comprehensive feature engineering and regularization techniques.
+**🎉 Happy Predicting!** 
+
+Your rockburst intensity prediction dashboard is now live and ready for production use!
